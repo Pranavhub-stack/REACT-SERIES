@@ -1,0 +1,35 @@
+warning: in the working copy of 'Two-way-binding-with-local-storage/src/App.jsx', LF will be replaced by CRLF the next time Git touches it
+D	Two-way binding with local storage/.gitignore
+D	Two-way binding with local storage/README.md
+D	Two-way binding with local storage/eslint.config.js
+D	Two-way binding with local storage/index.html
+D	Two-way binding with local storage/package-lock.json
+D	Two-way binding with local storage/package.json
+D	Two-way binding with local storage/public/favicon.svg
+D	Two-way binding with local storage/public/icons.svg
+D	Two-way binding with local storage/src/App.css
+D	Two-way binding with local storage/src/App.jsx
+D	Two-way binding with local storage/src/assets/hero.png
+D	Two-way binding with local storage/src/assets/react.svg
+D	Two-way binding with local storage/src/assets/vite.svg
+D	Two-way binding with local storage/src/index.c
+D	Two-way binding with local storage/src/index.css
+D	Two-way binding with local storage/src/main.jsx
+D	Two-way binding with local storage/vite.config.js
+M	Two-way-binding-with-local-storage/src/App.jsx
+D	UseEffect-Api/.gitignore
+D	UseEffect-Api/README.md
+D	UseEffect-Api/eslint.config.js
+D	UseEffect-Api/index.html
+D	UseEffect-Api/package-lock.json
+D	UseEffect-Api/package.json
+D	UseEffect-Api/public/favicon.svg
+D	UseEffect-Api/public/icons.svg
+D	UseEffect-Api/src/App.css
+D	UseEffect-Api/src/App.jsx
+D	UseEffect-Api/src/assets/hero.png
+D	UseEffect-Api/src/assets/react.svg
+D	UseEffect-Api/src/assets/vite.svg
+D	UseEffect-Api/src/index.css
+D	UseEffect-Api/src/main.jsx
+D	UseEffect-Api/vite.config.js
