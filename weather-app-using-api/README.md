@@ -4,7 +4,9 @@ A modern and responsive Weather Application built using React.js and Open-Meteo 
 
 ## 🚀 Live Demo
 
-Coming Soon
+## 🌐 Live Demo
+
+[View Weather App](https://weather-app-using-api-beta.vercel.app)
 
 ## ✨ Features
 
