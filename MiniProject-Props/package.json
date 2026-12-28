@@ -10,7 +10,11 @@
     "preview": "vite preview"
   },
   "dependencies": {
+<<<<<<< HEAD
     "lucide-react": "^1.96.0",
+=======
+    "lucide-react": "^1.94.0",
+>>>>>>> af3030e (Styling-Completed)
     "react": "^19.2.4",
     "react-dom": "^19.2.4"
   },
